@@ -1,4 +1,4 @@
-# Mini Projeto - Terminal Bancário
+# Projeto - Terminal Bancário
 
 Simulador bancário em Python com cadastro de titulares, abertura de contas corrente e poupança, depósitos, saques, transferências e extratos. O projeto usa a biblioteca padrão e mantém os dados em memória durante a sessão. Ao sair, os cadastros, saldos e extratos da sessão são descartados.
 
