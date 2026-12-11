@@ -1,0 +1,5 @@
+/banco.sqlite3
+/banco.sqlite3-journal
+/banco.sqlite3-shm
+/banco.sqlite3-wal
+__pycache__/
